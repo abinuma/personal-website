@@ -229,3 +229,43 @@ a {
   }
   
 }
+
+
+/* Cards */
+.card {
+  border-radius: 7px;
+  box-shadow: 0 0 20px 10px #f3f3f3;
+  overflow: hidden;
+}
+
+.card__header,
+.card__body {
+  padding: 2rem 3rem;
+}
+
+.card--primary .card__header {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.card--secondary .card__header {
+  background: var(--color-secondary);
+  color: #fff;
+}
+
+
+ 
+/*Media*//*
+.media{
+  display: flex;
+}
+.media__title{
+  margin: 0;
+
+}
+.media__body{
+  margin: 0 2rem;
+}
+.media__image{
+  margin-top: 1rem;
+} */

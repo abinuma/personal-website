@@ -318,7 +318,7 @@ Plans
 
 
  
-/*Media*//*
+/* Media*/
 .media{
   display: flex;
 }
@@ -331,4 +331,4 @@ Plans
 }
 .media__image{
   margin-top: 1rem;
-} */
+}
